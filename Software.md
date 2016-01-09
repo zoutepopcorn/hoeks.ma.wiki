@@ -3,8 +3,7 @@ Software part
 
 ### 2. Import the ESP8266 Arduino files
 
-In Arduino
-**Preferences window**
+Arduino -> **Preferences window**
 Add Additional Board Manager URLs field:
 **http://arduino.esp8266.com/stable/package_esp8266com_index.json**
 **Tools > Board** menu and install esp8266 platform (and don't forget to select your **ESP8266 nodeMCU 1.0 for prototyping** board from Tools > Board menu after installation).
