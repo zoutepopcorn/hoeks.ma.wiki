@@ -1,4 +1,4 @@
-## Software part
+Software part
 ### 1. Install the Arduino IDE.
 
 ### 2. Import the ESP8266 Arduino files
