@@ -8,7 +8,9 @@ Add Additional Board Manager URLs field:
 
 http://arduino.esp8266.com/stable/package_esp8266com_index.json
 
-**Tools > Board** menu and install esp8266 platform (select **Tools > Board** nodeMCU 1.0).
+**Tools > Board** menu and install esp8266 platform 
+
+Restart your Arduino I think.. And then select **Tools > Board** nodeMCU 1.0
 (copied form lib: https://github.com/esp8266/Arduino)
 
 ### 3 Download Telkamps lib
