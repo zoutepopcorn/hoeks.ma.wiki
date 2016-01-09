@@ -1,4 +1,5 @@
 **Hoeks.ma Location (HLC)**
+
 Hoeks.ma Location is way to get your location with a LoRaWAN + WiFi microcontroller.
 
 The microcontroller scans for mac-adresses from nearby access points. Than it will send this to your server. The server will do an API call to get the location from the device.
@@ -7,11 +8,13 @@ The microcontroller scans for mac-adresses from nearby access points. Than it wi
 **1.** Install the Arduino IDE.
 
 **2.** Import the ESP8266 Arduino files (https://github.com/esp8266/Arduino)
+
 Start Arduino and open **Preferences window**.
 Enter **http://arduino.esp8266.com/stable/package_esp8266com_index.json** into Additional **Board Manager URLs** field. You can add multiple URLs, separating them with commas.
 Open Boards Manager from **Tools > Board** menu and install esp8266 platform (and don't forget to select your **ESP8266** board from Tools > Board menu **after installation**).
 
-**3**
+**3** Download Telkamps lib
+
 Download the ZIP file from Thomas Telkamp port of the IBM library:
 https://github.com/tftelkamp/arduino-lmic-v1.5
 Import copy / past it your Arduino\libraries folder
