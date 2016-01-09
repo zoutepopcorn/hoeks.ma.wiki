@@ -11,7 +11,7 @@ The microcontroller scans for mac-adresses from nearby access points. Than it wi
 
 Start Arduino and open **Preferences window**.
 Enter **http://arduino.esp8266.com/stable/package_esp8266com_index.json** into Additional **Board Manager URLs** field. You can add multiple URLs, separating them with commas.
-Open Boards Manager from **Tools > Board** menu and install esp8266 platform (and don't forget to select your **ESP8266 nodeMCU 1.0 for prototyping** board from Tools > Board menu **after installation**).
+Open Boards Manager from **Tools > Board** menu and install esp8266 platform (and don't forget to select your **ESP8266 nodeMCU 1.0 for prototyping** board from Tools > Board menu after installation).
 copied form lib: https://github.com/esp8266/Arduino
 
 ### 3 Download Telkamps lib
